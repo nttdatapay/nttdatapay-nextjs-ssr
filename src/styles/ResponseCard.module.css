@@ -1,0 +1,116 @@
+.card {
+  width: 100%;
+  max-width: 520px;
+  background: var(--card-bg);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  padding: 32px;
+}
+
+.title {
+  font-size: 20px;
+  margin: 0 0 16px;
+  text-align: center;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.success {
+  color: var(--success);
+  background: var(--success-bg);
+}
+
+.pending {
+  color: var(--pending);
+  background: var(--pending-bg);
+}
+
+.failed {
+  color: var(--failed);
+  background: var(--failed-bg);
+}
+
+.badgeRow {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.details {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.label {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.value {
+  text-align: right;
+  word-break: break-all;
+}
+
+.toggleButton {
+  display: block;
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--primary);
+  background: #eef3ff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.toggleButton:hover {
+  background: #e1ebff;
+}
+
+.fullJson {
+  margin-top: 16px;
+  max-height: 320px;
+  overflow: auto;
+  background: #1f2430;
+  color: #d6deeb;
+  padding: 16px;
+  border-radius: 10px;
+  font-size: 12px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+.backLink {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  color: var(--primary);
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.backLink:hover {
+  text-decoration: underline;
+}
