@@ -1,0 +1,38 @@
+:root {
+  --primary: #0b5fff;
+  --primary-dark: #0a4fd1;
+  --text: #1f2430;
+  --muted: #6b7280;
+  --bg: #f3f5f9;
+  --card-bg: #ffffff;
+  --border: #e2e5eb;
+  --success: #1a7f37;
+  --success-bg: #e6f6ea;
+  --pending: #9a6700;
+  --pending-bg: #fff4d6;
+  --failed: #d93025;
+  --failed-bg: #fdecea;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: var(--text);
+  padding: 24px;
+}
+
+/* Next.js wraps the page in #__next; let it span the flex body. */
+#__next {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
